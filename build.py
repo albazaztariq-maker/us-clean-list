@@ -54,7 +54,7 @@ DOC_KW = ["nature", "wild", "earth", "planet", "discover", "explor", "expedition
           "animal", "nat geo", "national geographic", "smithsonian", "magellan", "curiosity",
           "terra", "docu", "history", "love nature", "stingray", "wildearth", "real wild",
           "quest", "science", "space", "ocean", "safari", "zoo", "aquarium", "viasat nature",
-          "viasat explore", "viasat history", "bbc earth", "pbs nature", "travelxp", "outdoor"]
+          "viasat explore", "viasat history", "bbc earth", "pbs nature", "travelxp", "outdoor", "travel channel", "investigation discovery"]
 MOV_KW = ["movie", "cinema", "film", "cine", "hbo", "cinemax", "amc", "fxm", "tcm",
           "moviesphere", "filmrise", "rakuten", "sony one", "movi", "showtime", "hallmark movies",
           "lifetime movie", "pixl", "mgm", "paramount", "warner", "axn", "mbc 2", "mbc2",
@@ -102,6 +102,53 @@ def nkey(name):
     n = re.sub(r'\s*\((\d{3,4}p|HD|SD|4K)\)\s*$', '', n, flags=re.I)
     return re.sub(r'\s+', ' ', n).strip().lower()
 
+
+# ---- Country | category grouping (2026-12-17) ----
+COUNTRY_AR = {
+ "united states":"أمريكا","united kingdom":"بريطانيا","qatar":"قطر","united arab emirates":"الإمارات",
+ "saudi arabia":"السعودية","egypt":"مصر","iraq":"العراق","france":"فرنسا","germany":"ألمانيا",
+ "czechia":"التشيك","canada":"كندا","australia":"أستراليا","international":"دولي","india":"الهند",
+ "turkey":"تركيا","spain":"إسبانيا","italy":"إيطاليا","netherlands":"هولندا","brazil":"البرازيل",
+ "mexico":"المكسيك","japan":"اليابان","south korea":"كوريا الجنوبية","china":"الصين","russia":"روسيا",
+}
+CAT_AR = {"DOC":"وثائقيات واكتشاف","MOV":"أفلام","SPORT":"رياضة","KID":"أطفال","NEWS":"أخبار"}
+CAT_RANK = ["رياضة","أفلام","وثائقيات واكتشاف","أطفال","أخبار"]
+# omxx international/English feeds that fit this list's categories (live iptv-org source)
+OMXX_US = re.compile(r"bbc earth middle east|national geographic (wild )?middle east|animal planet europe|"
+                     r"travel channel emea|tcm middle east|cartoon network mena|star movies middle east|"
+                     r"investigation discovery europe|bein sports english", re.I)
+_country_by_url = {}
+_country_by_name = {}
+
+def _load_country_index():
+    try:
+        for e in parse(fetch_text("https://iptv-org.github.io/iptv/index.country.m3u")):
+            _country_by_url[e["url"]] = e.get("group", "")
+            _country_by_name.setdefault(nkey(e["name"]), e.get("group", ""))
+            if "omxx" in e["url"] and OMXX_US.search(e["name"]):
+                cat = categorize(e)
+                if cat and not e["url"].endswith(".mpd"):
+                    k = nkey(e["name"])
+                    if k not in pool:
+                        e["cat"] = cat
+                        pool[k] = e
+    except Exception as ex:
+        print("country index fail", ex)
+
+def country_of(ch):
+    n = ch["name"].lower()
+    if re.search(r"\bbein\b|al jazeera", n): return "قطر"
+    if re.search(r"bbc earth|animal planet|travel channel|tcm|cartoon network|star movies|investigation discovery|national geographic middle east|nat geo wild middle east", n): return "دولي"
+    if "sky news arabia" in n: return "الإمارات"
+    if re.search(r"al arabiya|al hadath|asharq", n): return "السعودية"
+    if re.search(r"bbc|sky news|gb news", n): return "بريطانيا"
+    if re.search(r"france 24", n): return "فرنسا"
+    if re.search(r"\bdw\b", n): return "ألمانيا"
+    if re.search(r"trt world", n): return "تركيا"
+    if re.search(r"euronews", n): return "دولي"
+    raw = _country_by_url.get(ch["url"]) or _country_by_name.get(nkey(ch["name"])) or ""
+    return COUNTRY_AR.get(raw.strip().lower(), raw.strip() or "أمريكا")
+
 entries = parse(fetch_text(SRC))
 pool = {}
 for ch in entries:
@@ -112,6 +159,7 @@ for ch in entries:
     if k not in pool:
         ch["cat"] = cat
         pool[k] = ch
+_load_country_index()
 cands = list(pool.values())
 print(f"candidates: {len(cands)}", Counter(c["cat"] for c in cands))
 
@@ -160,23 +208,24 @@ with ThreadPoolExecutor(max_workers=12) as ex:
 passed = [c for c, ok in results if ok]
 print(f"PASS {len(passed)} / {len(cands)}", Counter(c["cat"] for c in passed))
 
-GROUPS = {"DOC": "وثائقيات وطبيعة واستكشاف", "MOV": "أفلام", "SPORT": "رياضة", "KID": "أطفال", "NEWS": "أخبار"}
-by_cat = {}
-for ch in passed:
-    by_cat.setdefault(ch["cat"], []).append(ch)
+def sort_key(ch):
+    country = country_of(ch)
+    cat = CAT_AR[ch["cat"]]
+    cr = 0 if country == "أمريكا" else (90 if country == "دولي" else 50)
+    return (cr, country, CAT_RANK.index(cat), ch["name"].lower())
 out = ["#EXTM3U"]
-for cat in ["DOC", "MOV", "SPORT", "KID", "NEWS"]:
-    for ch in sorted(by_cat.get(cat, []), key=lambda c: c["name"].lower()):
-        block = []
-        for ln in ch["block"]:
-            if ln.startswith("#EXTINF"):
-                if 'group-title="' in ln:
-                    ln = re.sub(r'group-title="[^"]*"', f'group-title="{GROUPS[cat]}"', ln)
-                else:
-                    ln = ln.replace("#EXTINF:-1 ", f'#EXTINF:-1 group-title="{GROUPS[cat]}" ', 1)
-            block.append(ln)
-        out.extend(block)
-        out.append(ch["url"])
+for ch in sorted(passed, key=sort_key):
+    grp = f"{country_of(ch)} | {CAT_AR[ch['cat']]}"
+    block = []
+    for ln in ch["block"]:
+        if ln.startswith("#EXTINF"):
+            if 'group-title="' in ln:
+                ln = re.sub(r'group-title="[^"]*"', f'group-title="{grp}"', ln)
+            else:
+                ln = ln.replace("#EXTINF:-1 ", f'#EXTINF:-1 group-title="{grp}" ', 1)
+        block.append(ln)
+    out.extend(block)
+    out.append(ch["url"])
 with open(OUT, "w") as f:
     f.write("\n".join(out) + "\n")
 print("wrote", OUT)
