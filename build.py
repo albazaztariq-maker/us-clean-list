@@ -97,6 +97,21 @@ def categorize(ch):
         return "SPORT"
     return None
 
+
+# Naming format (Hussein, 2026-12-19): "Name |1080P|HD" for 720p+,
+# "Name |576P|" below. Resolution measured from the stream master
+# playlist (RESOLUTION) or the source-declared (NNNp) tag; never invented.
+def fmt_name(name, p=0):
+    m = re.search(r'\|(\d{3,4})P\|', name) or re.search(r'\((\d{3,4})p\)', name)
+    if not p and m: p = int(m.group(1))
+    base = re.sub(r'\s*\|\d{3,4}P\|(HD)?\s*$', '', name)
+    base = re.sub(r'\s*\((\d{3,4}p|4K|UHD|HD|SD)\)\s*$', '', base, flags=re.I)
+    base = re.sub(r'\s+HD\s*$', '', base)
+    base = re.sub(r'\s+', ' ', base).strip()
+    if p >= 720: return f"{base} |{p}P|HD"
+    if p: return f"{base} |{p}P|"
+    return base
+
 def nkey(name):
     n = re.sub(r'\s*\[[^\]]*\]\s*$', '', name)
     n = re.sub(r'\s*\((\d{3,4}p|HD|SD|4K)\)\s*$', '', n, flags=re.I)
@@ -177,35 +192,44 @@ def test(ch):
         status, body = fetch(ch["url"], ua, ref)
         text = body.decode("utf-8", "ignore")
         if "#EXTM3U" not in text:
-            return (ch, False)
+            return (ch, False, 0)
+        ress = re.findall(r'RESOLUTION=(\d+)x(\d+)', text)
+        p = 0
+        if ress:
+            w, h = max(((int(a), int(b)) for a, b in ress), key=lambda x: x[0] * x[1])
+            p = h if w >= h else w
         items = [l.strip() for l in text.splitlines() if l.strip() and not l.startswith("#")]
         if not items:
-            return (ch, False)
+            return (ch, False, p)
         if "#EXT-X-STREAM-INF" in text:
             vurl = urljoin(ch["url"], items[0])
             s2, b2 = fetch(vurl, ua, ref)
             t2 = b2.decode("utf-8", "ignore")
             if "#EXTM3U" not in t2:
-                return (ch, False)
+                return (ch, False, p)
             segs = [l.strip() for l in t2.splitlines() if l.strip() and not l.startswith("#")]
             if not segs:
-                return (ch, False)
+                return (ch, False, p)
             seg = urljoin(vurl, segs[0])
         else:
             seg = urljoin(ch["url"], items[0])
         try:
             s, _ = fetch(seg, ua, ref, rng="bytes=0-2047")
-            return (ch, s in (200, 206))
+            return (ch, s in (200, 206), p)
         except Exception:
-            return (ch, False)
+            return (ch, False, p)
     except Exception:
-        return (ch, False)
+        return (ch, False, 0)
 
 results = []
 with ThreadPoolExecutor(max_workers=12) as ex:
     for r in ex.map(test, cands):
         results.append(r)
-passed = [c for c, ok in results if ok]
+passed = []
+for c, ok, p in results:
+    if ok:
+        c["p"] = p
+        passed.append(c)
 print(f"PASS {len(passed)} / {len(cands)}", Counter(c["cat"] for c in passed))
 
 def sort_key(ch):
@@ -223,6 +247,7 @@ for ch in sorted(passed, key=sort_key):
                 ln = re.sub(r'group-title="[^"]*"', f'group-title="{grp}"', ln)
             else:
                 ln = ln.replace("#EXTINF:-1 ", f'#EXTINF:-1 group-title="{grp}" ', 1)
+            ln = ln.rsplit(",", 1)[0] + "," + fmt_name(ch["name"], ch.get("p", 0))
         block.append(ln)
     out.extend(block)
     out.append(ch["url"])
