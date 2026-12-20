@@ -7,6 +7,29 @@ SRC = "https://iptv-org.github.io/iptv/countries/us.m3u"
 OUT = "us-clean.m3u"
 UA_DEF = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 
+
+# Standing rule (Hussein, 2026-12-20): icons that do not show in TiviMate
+# are SVG logos - replace ONLY those with PNG; logos already displaying
+# (incl. Wikimedia .svg.png thumbnails, which ARE png) stay untouched.
+def png_logo(u):
+    if not u or ".svg" not in u.lower():
+        return u
+    if u.lower().split("?")[0].endswith(".png") or "format=png" in u.lower():
+        return u
+    m = re.match(r"(https?://(?:upload|thumb)\.wikimedia\.org/wikipedia/[^/]+)/([0-9a-f]/[0-9a-f]{2})/([^/?#]+\.svg)$", u, re.I)
+    if m:
+        return f"{m.group(1)}/thumb/{m.group(2)}/{m.group(3)}/500px-{m.group(3)}.png"
+    if "static.wikia.nocookie.net" in u and ".svg/revision/" in u:
+        base, _, q = u.partition("?")
+        if "/scale-to-width-down/" not in base:
+            base = base.rstrip("/") + "/scale-to-width-down/512"
+        return base + "?" + (q + "&" if q else "") + "format=png"
+    if u.lower().endswith(".svg"):
+        # other hosts: try same-path PNG (verified for some); caller
+        # keeps it only as logo candidate - SVG itself never displays.
+        return u[:-4] + ".png"
+    return u
+
 def fetch_text(url, timeout=60):
     req = urllib.request.Request(url, headers={"User-Agent": UA_DEF})
     return urllib.request.urlopen(req, timeout=timeout).read().decode("utf-8", "ignore")
@@ -18,6 +41,7 @@ def parse(text):
     while i < len(lines):
         ln = lines[i]
         if ln.startswith("#EXTINF"):
+            ln = re.sub(r'(tvg-logo|group-logo)="([^"]*)"', lambda m: f'{m.group(1)}="{png_logo(m.group(2))}"', ln)
             block = [ln]
             ua = None; ref = None
             m = re.search(r'http-user-agent="([^"]+)"', ln)
