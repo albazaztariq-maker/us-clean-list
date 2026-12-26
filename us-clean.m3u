@@ -21,7 +21,7 @@ http://23.237.104.27:8080/USA_ESPN1/index.m3u8
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1 tvg-id="ESPN2.us@SD" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="أمريكا | رياضة",ESPN 2 |720P|HD
 http://23.237.104.27:8080/USA_ESPN2/index.m3u8
-#EXTINF:-1 tvg-id="ESPN2.us@HD" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="أمريكا | رياضة",ESPN 2 |1080P|HD
+#EXTINF:-1 tvg-id="ESPN2.us@HD" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="أمريكا | رياضة",ESPN 2 |720P|HD
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1 tvg-id="ESPNDeportes.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/ESPN_Deportes.svg/960px-ESPN_Deportes.svg.png" group-title="أمريكا | رياضة",ESPN Deportes |1080P|HD
 http://168.228.194.242:48002/play/a0of/index.m3u8
@@ -43,6 +43,8 @@ http://23.237.104.27:8080/USA_FS1/index.m3u8
 https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
 #EXTINF:-1 tvg-id="FuboSportsNetwork.us@SD" tvg-logo="https://i.imgur.com/qFNRJLb.png" group-title="أمريكا | رياضة",Fubo Sports Network |1080P|HD
 https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
+#EXTINF:-1 tvg-id="FuboSportsNetwork.us@HD" tvg-logo="https://i.imgur.com/qFNRJLb.png" group-title="أمريكا | رياضة",Fubo Sports Network |1080P|HD
+http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test
 #EXTINF:-1 tvg-id="HBCUGOSports.us@SD" tvg-logo="https://i.imgur.com/TY6sx5W.png" group-title="أمريكا | رياضة",HBCU-GO Sports |720P|HD
 https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="LacrosseTV.us@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m_xSJFydxZ9QBU-85OuchjmzS0Bo0_Tukmk7to8hBfyl8=s512-c-k-c0x00ffffff-no-rj" group-title="أمريكا | رياضة",Lacrosse TV |720P|HD
@@ -55,7 +57,7 @@ http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_boston/index.m3u8
 http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_california/index.m3u8
 #EXTINF:-1 tvg-id="NBCSportsNOW.us@SD" tvg-logo="https://i.imgur.com/EzNf2Yx.png" group-title="أمريكا | رياضة",NBC Sports NOW |1080P|HD
 https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
-#EXTINF:-1 tvg-id="NFLRedZone.us@SD" tvg-logo="https://i.imgur.com/5lPqQj5.png" group-title="أمريكا | رياضة",NFL RedZone (1080p) [Not 24/7] |1080P|HD
+#EXTINF:-1 tvg-id="NFLRedZone.us@SD" tvg-logo="https://i.imgur.com/5lPqQj5.png" group-title="أمريكا | رياضة",NFL RedZone (1080p) [Not 24/7] |720P|HD
 http://edge02.cdn.omxx.net/live/en/us/unit/nfl_redzone/index.m3u8
 #EXTINF:-1 tvg-id="NHLNetwork.us@SD" tvg-logo="https://i.imgur.com/UNZ8bef.png" group-title="أمريكا | رياضة",NHL Network |720P|HD
 http://edge02.cdn.omxx.net/live/en/us/unit/nhl_network/index.m3u8
@@ -89,7 +91,7 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannel
 https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 #EXTINF:-1 tvg-id="TVSBowlingNetwork.us@SD" tvg-logo="https://www.watchyour.tv/channels/logo/tvs-bowling-network.jpg" group-title="أمريكا | رياضة",TVS Bowling Network |720P|HD
 https://rpn.bozztv.com/gusa/gusa-tvsbowling/index.m3u8
-#EXTINF:-1 tvg-id="TVSBoxing.us@SD" tvg-logo="https://i.imgur.com/30ZoF75.png" group-title="أمريكا | رياضة",TVS Boxing |360P|
+#EXTINF:-1 tvg-id="TVSBoxing.us@SD" tvg-logo="https://i.imgur.com/30ZoF75.png" group-title="أمريكا | رياضة",TVS Boxing |720P|HD
 https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8
 #EXTINF:-1 tvg-id="TVSClassicSports.us@SD" tvg-logo="https://i.imgur.com/auR0Mi6.png" group-title="أمريكا | رياضة",TVS Classic Sports |720P|HD
 https://rpn.bozztv.com/gusa/gusa-tvs/index.m3u8
@@ -97,7 +99,7 @@ https://rpn.bozztv.com/gusa/gusa-tvs/index.m3u8
 https://rpn.bozztv.com/gusa/gusa-tvssports/index.m3u8
 #EXTINF:-1 tvg-id="TVSSportsBureau.us@SD" tvg-logo="" group-title="أمريكا | رياضة",TVS Sports Bureau |720P|HD
 https://rpn.bozztv.com/gusa/gusa-tvssportsbureau/index.m3u8
-#EXTINF:-1 tvg-id="TVSTurbo.us@SD" tvg-logo="https://i.imgur.com/7zYIbU1.png" group-title="أمريكا | رياضة",TVS Turbo |360P|
+#EXTINF:-1 tvg-id="TVSTurbo.us@SD" tvg-logo="https://i.imgur.com/7zYIbU1.png" group-title="أمريكا | رياضة",TVS Turbo |960P|HD
 https://rpn.bozztv.com/gusa/gusa-tvsturbo/index.m3u8
 #EXTINF:-1 tvg-id="TVSWomenSports.us@SD" tvg-logo="https://i.imgur.com/8hC4PfF.png" group-title="أمريكا | رياضة",TVS Women Sports |720P|HD
 https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8
@@ -107,7 +109,7 @@ https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
 https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8
 #EXTINF:-1 tvg-id="WorldPokerTour.us@US" tvg-logo="https://i.imgur.com/98kLMjj.png" group-title="أمريكا | رياضة",World Poker Tour |1080P|HD
 https://d2e00kr7m9coe4.cloudfront.net/scheduler/scheduleMaster/406.m3u8
-#EXTINF:-1 tvg-id="WWENetwork.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/WWE_Network_logo.svg/500px-WWE_Network_logo.svg.png" group-title="أمريكا | رياضة",WWE Network |1080P|HD
+#EXTINF:-1 tvg-id="WWENetwork.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/WWE_Network_logo.svg/500px-WWE_Network_logo.svg.png" group-title="أمريكا | رياضة",WWE Network |720P|HD
 http://edge02.cdn.omxx.net/live/en/us/unit/wwe_network/index.m3u8
 #EXTINF:-1 tvg-id="XFCTV.us@SD" tvg-logo="https://i.imgur.com/LcfzmG0.png" group-title="أمريكا | رياضة",XFC TV |720P|HD
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2247
@@ -155,7 +157,7 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2229
 https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8
 #EXTINF:-1 tvg-id="HallmarkMoviesMore.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/29af70d1-d3ba-4a16-bc4d-bd99e7e7def4/hallmark-movies-and-more_color.png" group-title="أمريكا | أفلام",Hallmark Movies & More |720P|HD
 https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
-#EXTINF:-1 tvg-id="HBOComedy.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/HBO_Comedy_%282014%29.svg/960px-HBO_Comedy_%282014%29.svg.png" group-title="أمريكا | أفلام",HBO Comedy |1080P|HD
+#EXTINF:-1 tvg-id="HBOComedy.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/HBO_Comedy_%282014%29.svg/960px-HBO_Comedy_%282014%29.svg.png" group-title="أمريكا | أفلام",HBO Comedy |720P|HD
 http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8
 #EXTINF:-1 tvg-id="KidsFlix.us@SD" tvg-logo="https://i.imgur.com/4Pn0ADQ.png" group-title="أمريكا | أفلام",KidsFlix (1080p) [Not 24/7] |720P|HD
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
@@ -187,13 +189,13 @@ https://aka-live1050.delivery.roku.com/bf4fff9b-e81f-4dcb-baaf-71b75e091599/t2-o
 http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8
 #EXTINF:-1 tvg-id="ShowtimeFamilyZone.us@East" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Showtime_Family_Zone.svg/960px-Showtime_Family_Zone.svg.png" group-title="أمريكا | أفلام",Showtime Family Zone |1080P|HD
 http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
-#EXTINF:-1 tvg-id="ShowtimeShowcase.us@East" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Showtime_Showcase.svg/960px-Showtime_Showcase.svg.png" group-title="أمريكا | أفلام",Showtime Showcase |1080P|HD
+#EXTINF:-1 tvg-id="ShowtimeShowcase.us@East" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Showtime_Showcase.svg/960px-Showtime_Showcase.svg.png" group-title="أمريكا | أفلام",Showtime Showcase |720P|HD
 http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8
 #EXTINF:-1 tvg-id="SonyMovies.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" group-title="أمريكا | أفلام",Sony Movies (United States) |720P|HD
 https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="StarAction.us@SD" tvg-logo="https://i.imgur.com/XD1Tpet.png" group-title="أمريكا | أفلام",Star Action |720P|HD
 http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
-#EXTINF:-1 tvg-id="Starz.us@East" tvg-logo="https://i.imgur.com/N7oSm4d.png" group-title="أمريكا | أفلام",Starz |720P|HD
+#EXTINF:-1 tvg-id="Starz.us@East" tvg-logo="https://i.imgur.com/N7oSm4d.png" group-title="أمريكا | أفلام",Starz |1080P|HD
 http://23.237.104.27:8080/USA_STARZ/index.m3u8
 #EXTINF:-1 tvg-id="StarzEdge.us@East" tvg-logo="https://i.imgur.com/MvH3Cz2.png" group-title="أمريكا | أفلام",Starz Edge |432P|
 http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8
@@ -205,19 +207,19 @@ http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
 https://amc-amcpresents-1-us.xumo.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="SundanceTV.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Sundance_TV_Logo.png" group-title="أمريكا | أفلام",Sundance TV (1080p) [Not 24/7] |1080P|HD
 http://edge02.cdn.omxx.net/live/en/us/unit/sundance_hd/index.m3u8
-#EXTINF:-1 tvg-id="SYFY.us@East" tvg-logo="https://i.imgur.com/4fMWhUE.png" group-title="أمريكا | أفلام",SYFY |1080P|HD
+#EXTINF:-1 tvg-id="SYFY.us@East" tvg-logo="https://i.imgur.com/4fMWhUE.png" group-title="أمريكا | أفلام",SYFY |720P|HD
 http://edge02.cdn.omxx.net/live/en/us/unit/syfy/index.m3u8
 #EXTINF:-1 tvg-id="TheMovieChannel.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/The_Movie_Channel.svg/960px-The_Movie_Channel.svg.png" group-title="أمريكا | أفلام",The Movie Channel |720P|HD
 http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8
-#EXTINF:-1 tvg-id="TVSClassicMovies.us@SD" tvg-logo="https://i.imgur.com/st1xMsw.png" group-title="أمريكا | أفلام",TVS Classic Movies |290P|
+#EXTINF:-1 tvg-id="TVSClassicMovies.us@SD" tvg-logo="https://i.imgur.com/st1xMsw.png" group-title="أمريكا | أفلام",TVS Classic Movies |360P|
 https://rpn.bozztv.com/gusa/gusa-tvsclassicmovies/index.m3u8
-#EXTINF:-1 tvg-id="TVSDriveInMovie.us@SD" tvg-logo="https://i.imgur.com/OR9APjb.png" group-title="أمريكا | أفلام",TVS Drive In Movie |270P|
+#EXTINF:-1 tvg-id="TVSDriveInMovie.us@SD" tvg-logo="https://i.imgur.com/OR9APjb.png" group-title="أمريكا | أفلام",TVS Drive In Movie |480P|
 https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8
 #EXTINF:-1 tvg-id="TVSNostalgiaMovies.us@SD" tvg-logo="https://i.imgur.com/w4fxiKi.png" group-title="أمريكا | أفلام",TVS Nostalgia Movies |480P|
 https://rpn.bozztv.com/gusa/gusa-tvsNostalgiaMovies/index.m3u8
 #EXTINF:-1 tvg-id="TVSWesternMovie.us@SD" tvg-logo="https://i.imgur.com/dwr98qb.png" group-title="أمريكا | أفلام",TVS Western Movie |360P|
 https://rpn.bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8
-#EXTINF:-1 tvg-id="USANetwork.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" group-title="أمريكا | أفلام",USA Network |1080P|HD
+#EXTINF:-1 tvg-id="USANetwork.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" group-title="أمريكا | أفلام",USA Network |720P|HD
 http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8
 #EXTINF:-1 tvg-id="WatchitScream.us@SD" tvg-logo="https://i.imgur.com/bz3Caum.png" group-title="أمريكا | أفلام",Watch it Scream! |720P|HD
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2246
@@ -304,7 +306,7 @@ https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83da
 https://fast-channels.sinclairstoryline.com/THENEST/index.m3u8
 #EXTINF:-1 tvg-id="TrueHistory.us@SD" tvg-logo="https://i.imgur.com/1BHDGXx.png" group-title="أمريكا | وثائقيات واكتشاف",True History |720P|HD
 https://linear-188.frequency.stream/dist/glewedtv/188/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="TVSHollywoodHistory.us@SD" tvg-logo="https://i.imgur.com/QtQGyMS.png" group-title="أمريكا | وثائقيات واكتشاف",TVS Hollywood History |358P|
+#EXTINF:-1 tvg-id="TVSHollywoodHistory.us@SD" tvg-logo="https://i.imgur.com/QtQGyMS.png" group-title="أمريكا | وثائقيات واكتشاف",TVS Hollywood History |408P|
 https://rpn.bozztv.com/gusa/gusa-tvshollywoohistory/index.m3u8
 #EXTINF:-1 tvg-id="Unidentified.us@SD" tvg-logo="https://i.imgur.com/naYszow.jpg" group-title="أمريكا | وثائقيات واكتشاف",Unidentified |1080P|HD
 https://d3ify425qsio2d.cloudfront.net/playlist.m3u8
@@ -350,7 +352,7 @@ https://d18fcxaqfnwjhj.cloudfront.net/CDN_Ingest/MCN6_MUSIC.smil/Playlist.m3u8
 https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
 #EXTINF:-1 tvg-id="Naruto.us@US" tvg-logo="https://i.imgur.com/M8X3Kvc.png" group-title="أمريكا | أطفال",Naruto |1080P|HD
 https://d21vn5eki5qsdi.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="NickJr.us@East" tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="أمريكا | أطفال",Nick Jr. (United States) |720P|HD
+#EXTINF:-1 tvg-id="NickJr.us@East" tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="أمريكا | أطفال",Nick Jr. (United States) |1080P|HD
 http://edge02.cdn.omxx.net/live/en/us/unit/nick_jr/index.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.us@East" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="أمريكا | أطفال",Nickelodeon (United States) (1080p) [Not 24/7] |1080P|HD
 http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
@@ -380,7 +382,7 @@ https://ryanandfriends-samsungau.amagi.tv/playlist.m3u8
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=71
 #EXTINF:-1 tvg-id="SmurfTV.us@SD" tvg-logo="https://img.static-ottera.com/prod/tg/linear_channel/thumbnails/widescreen/EJIyYyBMkbW5UntSCAkGp-uLla7Z8KWHvDjyEqoOf3k.jpg" group-title="أمريكا | أطفال",Smurf TV |720P|HD
 https://ta-sg1.vidinfra.com/ta-sg1/97bf70b4-9756-4e85-9012-11a984082df0/master.m3u8
-#EXTINF:-1 tvg-id="SonicTV.us@SD" tvg-logo="https://i.imgur.com/TKhRlrR.png" group-title="أمريكا | أطفال",Sonic TV |480P|
+#EXTINF:-1 tvg-id="SonicTV.us@SD" tvg-logo="https://i.imgur.com/TKhRlrR.png" group-title="أمريكا | أطفال",Sonic TV |720P|HD
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2260
 #EXTINF:-1 tvg-id="StarzKidsFamily.us@East" tvg-logo="https://i.imgur.com/eE9FzEP.png" group-title="أمريكا | أطفال",Starz Kids & Family |720P|HD
 http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
@@ -394,7 +396,7 @@ http://api.toonamiaftermath.com:3000/est/playlist.m3u8
 http://api.toonamiaftermath.com:3000/pst/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSHiTops.us@SD" tvg-logo="https://i.imgur.com/RiWg1IA.png" group-title="أمريكا | أطفال",TVS Hi Tops |484P|
 https://rpn.bozztv.com/gusa/gusa-hitops/index.m3u8
-#EXTINF:-1 tvg-id="TVSPinballNetwork.us@SD" tvg-logo="https://i.imgur.com/HHmc14i.png" group-title="أمريكا | أطفال",TVS Pinball Network |480P|
+#EXTINF:-1 tvg-id="TVSPinballNetwork.us@SD" tvg-logo="https://i.imgur.com/HHmc14i.png" group-title="أمريكا | أطفال",TVS Pinball Network |360P|
 https://rpn.bozztv.com/gusa/gusa-TVSCartoonNetwork/index.m3u8
 #EXTINF:-1 tvg-id="WatchitKID.us@SD" tvg-logo="https://i.imgur.com/YNx0j1b.png" group-title="أمريكا | أطفال",Watch it KID! |486P|
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2245
@@ -460,7 +462,7 @@ http://edge02.cdn.omxx.net/live/en/us/unit/bein_sports/index.m3u8
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSXTRAenEspanol.us@SD" tvg-logo="https://i.imgur.com/V562tpO.png" group-title="قطر | رياضة",beIN SPORTS XTRA en Espanol |1080P|HD
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
-#EXTINF:-1 tvg-id="BigTenNetwork.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png" group-title="دولي | رياضة",Big Ten Network |1080P|HD
+#EXTINF:-1 tvg-id="BigTenNetwork.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png" group-title="دولي | رياضة",Big Ten Network |720P|HD
 http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8
 #EXTINF:-1 tvg-id="FIFAPlus.uk@UnitedStates" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="دولي | رياضة",FIFA+ United States |720P|HD
 https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
@@ -468,7 +470,7 @@ https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 http://edge02.cdn.omxx.net/live/en/us/unit/golf_channel/index.m3u8
 #EXTINF:-1 tvg-id="MLBNetwork.us@SD" tvg-logo="https://i.imgur.com/sA5V39D.png" group-title="دولي | رياضة",MLB Network |720P|HD
 http://edge02.cdn.omxx.net/live/en/us/unit/mlb_network/index.m3u8
-#EXTINF:-1 tvg-id="NFLNetwork.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png" group-title="دولي | رياضة",NFL Network |720P|HD
+#EXTINF:-1 tvg-id="NFLNetwork.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png" group-title="دولي | رياضة",NFL Network |1080P|HD
 http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.at@US" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="دولي | رياضة",Red Bull TV US |1080P|HD
 https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8
@@ -488,7 +490,7 @@ https://183.giatvcdn.com/giatvplayout7/giatv-209163/playlist.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-208730/playlist.m3u8
 #EXTINF:-1 tvg-id="MaxcineFamily.us@HD" tvg-logo="https://gia.tv/streams/pptv/208817.png" group-title="دولي | أفلام",Maxcine Family |720P|HD
 https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8
-#EXTINF:-1 tvg-id="MaxcineKids.us@HD" tvg-logo="https://gia.tv/streams/pptv/209909.png" group-title="دولي | أفلام",Maxcine Kids |480P|
+#EXTINF:-1 tvg-id="MaxcineKids.us@HD" tvg-logo="https://gia.tv/streams/pptv/209909.png" group-title="دولي | أفلام",Maxcine Kids |720P|HD
 https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
 #EXTINF:-1 tvg-id="ParamountNetwork.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png" group-title="دولي | أفلام",Paramount Network (United States) |1080P|HD
 http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
@@ -496,8 +498,8 @@ http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
 #EXTINF:-1 tvg-id="TCM.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" group-title="دولي | أفلام",TCM (United States) |720P|HD
 http://edge02.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
-#EXTINF:-1 tvg-id="TCMMiddleEast.us@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest/scale-to-width-down/512?cb=20191224233600&format=png" group-title="دولي | أفلام",TCM Middle East |720P|HD
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8
+#EXTINF:-1 tvg-id="TCMMiddleEast.us@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest/scale-to-width-down/512?cb=20191224233600&format=png" group-title="دولي | أفلام",TCM Middle East |1080P|HD
+http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
 #EXTINF:-1 tvg-id="AmericanHeroesChannel.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png" group-title="دولي | وثائقيات واكتشاف",American Heroes Channel |720P|HD
 http://edge02.cdn.omxx.net/live/en/us/unit/american_heroes_channel_hd/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="دولي | وثائقيات واكتشاف",Animal Planet (United States) |1080P|HD
@@ -532,7 +534,7 @@ http://edge02.cdn.omxx.net/live/en/us/unit/cartoon_network/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-id="MrBeanAnimated.uk@English" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" group-title="دولي | أطفال",Mr Bean Animated |1080P|HD
 https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TomAndJerry.do@HD" tvg-logo="https://gia.tv/streams/pptv/208314.jpg?1750373428" group-title="دولي | أطفال",Tom And Jerry (720p) [Not 24/7] |720P|HD
+#EXTINF:-1 tvg-id="TomAndJerry.do@HD" tvg-logo="https://gia.tv/streams/pptv/208314.jpg?1750373428" group-title="دولي | أطفال",Tom And Jerry (720p) [Not 24/7] |480P|
 https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
 #EXTINF:-1 tvg-id="ToonGoggles.us@SD" tvg-logo="https://i.imgur.com/JMnxswq.png" group-title="دولي | أطفال",ToonGoggles |720P|HD
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=37
